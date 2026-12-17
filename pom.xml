@@ -41,7 +41,7 @@
             <!-- OpenAPI description at /v3/api-docs and Swagger UI at /swagger-ui.html -->
             <groupId>org.springdoc</groupId>
             <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
-            <version>3.2.1</version>
+            <version>3.3.0</version>
         </dependency>
 
         <dependency>
